@@ -39,3 +39,7 @@ The sketch sends the latest readings as context and asks for a one-sentence answ
 
 - Do not use real credentials in screenshots, examples, or public commits.
 - API availability and model names can change; update `GEMINI_MODEL` in the local sketch if your Gemini API account uses a different supported model.
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-30 at 8 57 23 PM" src="https://github.com/user-attachments/assets/6f045b48-efcc-4140-854d-3d2b67107cb2" />
+<img width="1600" height="748" alt="WhatsApp Image 2026-12-30 at 8 57 22 PM" src="https://github.com/user-attachments/assets/dd52549e-3e79-4630-bfdd-282d2aa12294" />
+
