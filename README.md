@@ -22,7 +22,7 @@ Install these using Arduino IDE Library Manager:
 
 ## Configure credentials
 
-1. Copy `secrets.example.h` to `secrets.h` in the sketch folder.
+1. Copy the root-level `secrets.example.h` to `secrets.h` in the repository root.
 2. Replace each placeholder in `secrets.h` with your own Adafruit IO username/key, Wi-Fi credentials, and Gemini API key.
 3. Keep `secrets.h` local. It is ignored by Git; never commit or share it.
 4. Open `WeatherMonitoring_Adafruit_AI/WeatherMonitoring_Adafruit_AI.ino` in Arduino IDE, select **Arduino UNO R4 WiFi**, and upload.
